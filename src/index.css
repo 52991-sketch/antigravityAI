@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: 249 250 251; /* gray-50 */
+    --color-surface: 255 255 255; /* white */
+    --color-text: 17 24 39; /* gray-900 */
+    --color-text-muted: 107 114 128; /* gray-500 */
+    --color-border: 229 231 235; /* gray-200 */
+    
+    /* Default Indigo theme */
+    --color-primary-50: 238 242 255;
+    --color-primary-100: 224 231 255;
+    --color-primary-200: 199 210 254;
+    --color-primary-300: 165 180 252;
+    --color-primary-400: 129 140 248;
+    --color-primary-500: 99 102 241;
+    --color-primary-600: 79 70 229;
+    --color-primary-700: 67 56 202;
+    --color-primary-800: 55 48 163;
+    --color-primary-900: 49 46 129;
+    --color-primary-950: 30 27 75;
+  }
+
+  .dark {
+    --color-background: 17 24 39; /* gray-900 */
+    --color-surface: 31 41 55; /* gray-800 */
+    --color-text: 249 250 251; /* gray-50 */
+    --color-text-muted: 156 163 175; /* gray-400 */
+    --color-border: 55 65 81; /* gray-700 */
+  }
+
+  /* Apply global background and text color to body */
+  body {
+    @apply bg-background text-text transition-colors duration-300 antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-surface/70 backdrop-blur-md border border-border/50 shadow-glass;
+  }
+  .glass-dark {
+    @apply bg-surface/50 backdrop-blur-lg border border-border/50 shadow-glass;
+  }
+}
